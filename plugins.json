@@ -47,8 +47,8 @@
       "repo": "JuliusBrussee/caveman",
       "track": "release",
       "pin": {
-        "ref": "v5.0.0",
-        "commit": "4df9715b97f1e7bfb2d5ca8a25a3a4526a8f977e"
+        "ref": "v5.1.0",
+        "commit": "35c0b3066f039a5e49f07faec2585270da15e37f"
       },
       "requires": {
         "node": "18"
