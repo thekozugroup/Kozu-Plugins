@@ -5,8 +5,8 @@
       "repo": "mksglu/context-mode",
       "track": "release",
       "pin": {
-        "ref": "v2.2.12",
-        "commit": "5c27a9d733b99c6bf13b3ecb467cd19214166d0b"
+        "ref": "v2.2.14",
+        "commit": "b389b89a41053740695bfb61f7a8abc445b42bf4"
       },
       "requires": {
         "node": "24.15"
