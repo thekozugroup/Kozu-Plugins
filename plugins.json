@@ -5,8 +5,8 @@
       "repo": "mksglu/context-mode",
       "track": "release",
       "pin": {
-        "ref": "v2.2.14",
-        "commit": "b389b89a41053740695bfb61f7a8abc445b42bf4"
+        "ref": "v2.2.17",
+        "commit": "32e8e36b2e3e3384262e65ee8710a162f15da0bf"
       },
       "requires": {
         "node": "24.15"
@@ -26,8 +26,8 @@
       "repo": "DietrichGebert/ponytail",
       "track": "release",
       "pin": {
-        "ref": "v5.3.3",
-        "commit": "7801d061243d7b753bad0e0b3c057cd250b11755"
+        "ref": "v5.4.0",
+        "commit": "4b36f09c2754e7663f93afe1ee8b79b684e59356"
       },
       "requires": {
         "node": "18"
